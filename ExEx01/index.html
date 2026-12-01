@@ -3,36 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>StockRoom Ex01</title>
+    <title>
+      Dia 1 — Exercício Integrado Completo (Nível 1 · Base Integrada)
+    </title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>StockRoom</h1>
+    <h1>Dia 1 — Exercício Integrado Completo (Nível 1 · Base Integrada)</h1>
+    <article id="card">
+      <h2>Nome do produto</h2>
+      <p id="quantidade">Quantidade: <span id="amount">5</span></p>
+      <button type="button" id="btn-add">+1</button>
+    </article>
 
-    <select name="estado" id="estado">
-      <option value="Ok">Ok</option>
-      <option value="FaltaPouco">Falta Pouco</option>
-      <option value="EmFalta">Em Falta</option>
-    </select>
-    <input type="button" value="Verificar" id="button" />
-    <div id="resultado"></div>
-
-    <script>
-      var btn = window.document.getElementById("button");
-      btn.addEventListener("click", verificar);
-      function verificar() {
-        var ce = window.document.getElementById("estado");
-        var r = window.document.getElementById("resultado");
-
-        const escolha = ce.value;
-
-        if (escolha == "Ok") {
-          r.innerText = "Não precisas comprar nada.";
-        } else if (escolha == "FaltaPouco") {
-          r.innerText = "Não há muita necessidade de comprar já.";
-        } else if (escolha == "EmFalta") {
-          r.innerText = "É preciso comprar com urgência.";
-        }
-      }
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>

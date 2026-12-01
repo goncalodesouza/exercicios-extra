@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background-color: rgb(30, 30, 30);
+  color: rgb(200, 200, 200);
+}
+#card {
+  background-color: rgb(42, 42, 42);
+  border: 2px solid rgb(70, 70, 70);
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+h2 {
+  font-size: 1.8em;
+}
+p {
+  font-size: 1.2em;
+}
+button {
+  background-color: rgb(42, 42, 42);
+  color: rgb(200, 200, 200);
+  border: 2px solid rgb(70, 70, 70);
+  font-size: 1.2em;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+button:hover {
+  background-color: rgb(70, 70, 70);
+  color: rgb(240, 240, 240);
+  border: 2px solid rgb(50, 50, 50);
+}
+button:focus-visible {
+  outline: 2px solid rgb(200, 200, 200);
+  outline-offset: 2px;
+}
