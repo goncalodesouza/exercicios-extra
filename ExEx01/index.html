@@ -3,18 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Dia 1 — Exercício Integrado Completo (Nível 1 · Base Integrada)
-    </title>
+    <title>Calculadora de Entrega Rápida</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Dia 1 — Exercício Integrado Completo (Nível 1 · Base Integrada)</h1>
-    <article id="card">
-      <h2>Nome do produto</h2>
-      <p id="quantidade">Quantidade: <span id="amount">5</span></p>
-      <button type="button" id="btn-add">+1</button>
-    </article>
+    <h1>Calculadora de Entrega Rápida</h1>
+    <main>
+      <section id="card">
+        <label for="dist">Introduza a distância</label>
+        <input
+          type="number"
+          name="distancia"
+          id="dist"
+          placeholder="entre 1 km e 50 km"
+          min="1"
+          max="50"
+          step="any"
+        />
+        <button type="button" id="calc-btn">Calcular</button>
+        <button type="button" id="limp-btn">Limpar</button>
+        <p id="resultado"></p>
+      </section>
+    </main>
 
     <script src="script.js"></script>
   </body>
