@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resumo de Turnos da Linha de Montagem</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Resumo de Turnos da Linha de Montagem</h1>
+    <main>
+      <div id="card">
+        <label for="horas">Digite o número de horas</label>
+        <input
+          type="number"
+          name="horas"
+          id="horas"
+          min="1"
+          max="12"
+          placeholder="De 1 até 12 horas."
+          step="0.5"
+        />
+        <select name="servico" id="servico">
+          <option value="" disabled selected>Selecione uma opção...</option>
+          <option value="diurno">Diurno</option>
+          <option value="noturno">Noturno</option>
+        </select>
+        <div id="card-buttons">
+          <button type="button" id="calc">Calcular</button>
+          <button type="button" id="limp">Limpar</button>
+        </div>
+        <p id="resultado"></p>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

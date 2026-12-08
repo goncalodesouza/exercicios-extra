@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consolidação de Condições e Múltiplos Campos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Consolidação de Condições e Múltiplos Campos</h1>
+    <main>
+      <section id="card">
+        <label for="horas">Número de horas de mão de obra</label>
+        <input
+          type="number"
+          name="horas"
+          id="horas"
+          min="0.5"
+          max="20"
+          step="0.5"
+          placeholder="Entre 0.5 e 20 horas"
+        />
+        <select name="servico" id="servico">
+          <option value="" disabled selected>Selecione uma opção...</option>
+          <option value="basica">Básica</option>
+          <option value="completa">Completa</option>
+        </select>
+        <div id="card-buttons">
+          <button type="button" id="calc-btn">Calcular</button>
+          <button type="button" id="limp-btn">Limpar</button>
+        </div>
+        <p id="resultado"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
