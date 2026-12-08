@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simulador de Tempo e Custo de Impressão</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Simulador de Tempo e Custo de Impressão</h1>
+
+    <main>
+      <section id="card">
+        <label for="paginas">Número de páginas...</label>
+        <input
+          type="number"
+          name="paginas"
+          id="paginas"
+          min="1"
+          max="500"
+          placeholder="Entre 1 e 500"
+        />
+        <button type="button" id="calc-btn">Calcular</button>
+        <button type="button" id="limp-btn">Limpar</button>
+        <p id="resultado"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

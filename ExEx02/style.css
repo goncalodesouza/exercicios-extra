@@ -1,0 +1,57 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #efece6;
+  color: #161a22;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+#card {
+  background-color: #fcfbf8;
+  box-shadow: 2px 2px 4px #525252;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 5px;
+}
+label {
+  font-size: 1.5em;
+}
+input,
+button {
+  font-size: 1em;
+  padding: 3px;
+  border: 2px solid #525866;
+  border-radius: 5px;
+}
+input::placeholder {
+  color: #525866;
+}
+#calc-btn {
+  background-color: #1d4ed8;
+  color: #fcfbf8;
+  transition: 0.2s;
+}
+#calc-btn:hover {
+  background-color: #1e40af;
+}
+#limp-btn {
+  background-color: #e5e1d8;
+  border: 2px solid #c7c1b5;
+  color: #161a22;
+}
+#resultado {
+  font-size: 1.2em;
+  font-weight: 600;
+}
