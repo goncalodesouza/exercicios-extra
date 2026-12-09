@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ciclos de repetição (for / while) e acumulação de valores</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Ciclos de repetição (for / while) e acumulação de valores</h1>
+    <main>
+      <section id="card">
+        <div id="card-content">
+          <div id="left">
+            <label for="inicio">Valor de início:</label>
+            <input
+              type="number"
+              name="inicio"
+              id="inicio"
+              placeholder="de 1 a 20"
+              min="1"
+              max="20"
+            />
+            <label for="fim">Valor de fim:</label>
+            <input
+              type="number"
+              name="fim"
+              id="fim"
+              placeholder="de 1 a 30"
+              min="1"
+              max="30"
+            />
+          </div>
+          <div id="card-buttons">
+            <button type="button" id="calc">Calcular rota</button>
+            <button type="button" id="limp">Limpar</button>
+          </div>
+        </div>
+        <hr />
+        <p id="resultado"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
