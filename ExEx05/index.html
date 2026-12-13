@@ -3,41 +3,54 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ciclos de repetição (for / while) e acumulação de valores</title>
+    <title>Lista de Tarefas Rápidas com Prioridade e Filtro</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Ciclos de repetição (for / while) e acumulação de valores</h1>
+    <header>
+      <h1>Lista de Tarefas Rápidas com Prioridade e Filtro</h1>
+      <p id="contador">Existem x tarefas pendentes</p>
+    </header>
     <main>
       <section id="card">
-        <div id="card-content">
-          <div id="left">
-            <label for="inicio">Valor de início:</label>
-            <input
-              type="number"
-              name="inicio"
-              id="inicio"
-              placeholder="de 1 a 20"
-              min="1"
-              max="20"
-            />
-            <label for="fim">Valor de fim:</label>
-            <input
-              type="number"
-              name="fim"
-              id="fim"
-              placeholder="de 1 a 30"
-              min="1"
-              max="30"
-            />
-          </div>
-          <div id="card-buttons">
-            <button type="button" id="calc">Calcular rota</button>
-            <button type="button" id="limp">Limpar</button>
-          </div>
+        <div id="area-tarefa">
+          <label for="tarefa">Introduz o nome da tarefa</label>
+          <input type="text" name="tarefa" id="tarefa" />
         </div>
-        <hr />
-        <p id="resultado"></p>
+        <div id="area-prioridade">
+          <label for="prioridade">Escolhe a prioridade da tarefa</label>
+          <select name="prioridade" id="prioridade">
+            <option value="baixa">Baixa</option>
+            <option value="media">Média</option>
+            <option value="alta">Alta</option>
+          </select>
+        </div>
+        <button type="button" id="adicionar">Adicionar tarefa</button>
+        <nav>
+          <ul>
+            <li>
+              <button
+                type="button"
+                class="filtro-btn ativo"
+                data-filtro="todas"
+              >
+                Todas
+              </button>
+            </li>
+            <li>
+              <button type="button" class="filtro-btn" data-filtro="pendentes">
+                Pendentes
+              </button>
+            </li>
+            <li>
+              <button type="button" class="filtro-btn" data-filtro="concluidas">
+                Concluídas
+              </button>
+            </li>
+          </ul>
+        </nav>
+        <ul id="contentor"></ul>
+        <p id="aviso"></p>
       </section>
     </main>
 
