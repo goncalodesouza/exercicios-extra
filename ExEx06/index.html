@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bancada de resistências</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Bancada de resistências</h1>
+    </header>
+    <main>
+      <section id="card">
+        <div id="card-topo">
+          <label for="resistencia"
+            >Introduz o valor da resistência (&#8486;)
+          </label>
+          <input
+            type="text"
+            name="resistencia"
+            id="resistencia"
+            placeholder="Escreve aqui..."
+          />
+        </div>
+        <hr />
+        <div id="card-meio">
+          <button type="button" id="btn">Validar e adicionar</button>
+          <p id="resultado"></p>
+        </div>
+        <hr />
+        <div id="card-fundo">
+          <p id="total-res"></p>
+          <ul></ul>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+  background-color: rgb(40, 40, 40);
+  color: #cdcdcd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+#card {
+  background-color: rgb(80, 80, 80);
+  border: 2px solid rgb(60, 60, 60);
+  border-radius: 15px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+#card-topo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2px;
+}
+#card-topo label {
+  font-size: 1.2em;
+}
+#card-topo input {
+  color: #cdcdcd;
+  background-color: rgb(60, 60, 60);
+  border: 2px solid rgb(40, 40, 40);
+  border-radius: 10px;
+  font-size: 1em;
+  padding: 3px;
+}
+#card-topo input::placeholder {
+  color: #cdcdcd;
+}
+#card-meio {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 5px;
+}
+#card-meio button {
+  color: #cdcdcd;
+  background-color: rgb(80, 80, 80);
+  border: 2px solid rgb(60, 60, 60);
+  border-radius: 10px;
+  font-size: 1em;
+  padding: 5px;
+}
+#card-fundo {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 5px;
+}
+ul {
+  background-color: rgb(60, 60, 60);
+  border: 2px solid rgb(40, 40, 40);
+  padding: 15px 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  list-style-position: inside;
+}
+hr {
+  background-color: rgb(40, 40, 40);
+  border: none;
+  border-radius: 50px;
+  height: 2px;
+}
