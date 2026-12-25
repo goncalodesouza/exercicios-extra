@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechBasto</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>TechBasto</h1>
+      <nav>
+        <ul>
+          <li>
+            <a href="#seccao-cartoes">Serviços</a>
+          </li>
+          <li>
+            <a href="#seccao-cta">Contacto</a>
+          </li>
+        </ul>
+        <button type="button" id="agenda-btn">Alterar agenda</button>
+      </nav>
+    </header>
+    <main>
+      <section id="seccao-hero">
+        <h2>Assistência técnica e montagem sem complicações</h2>
+        <p id="hero-descricao">
+          Diagnóstico claro, manutenção preventiva e páginas prontas a crescer.
+        </p>
+        <p id="vagas-estado" class="is-disponivel">Vagas esta semana</p>
+      </section>
+      <section id="seccao-cartoes">
+        <article class="cartao">
+          <h3>Diagnóstico</h3>
+          <p class="cartao-descricao">
+            Verificação rápida do problema antes de mexer.
+          </p>
+          <p class="cartao-etiqueta">Base</p>
+        </article>
+        <article class="cartao">
+          <h3>Manutenção</h3>
+          <p class="cartao-descricao">
+            Limpeza, temperaturas e estabilidade no dia a dia.
+          </p>
+          <p class="cartao-etiqueta">Agendamento</p>
+        </article>
+        <article class="cartao">
+          <h3>Montagem</h3>
+          <p class="cartao-descricao">
+            Instalação limpa e configuração pronta a usar.
+          </p>
+          <p class="cartao-etiqueta">Base</p>
+        </article>
+      </section>
+      <section id="seccao-cta">
+        <form id="form-contacto">
+          <label for="input-nome">Introduza o seu nome</label>
+          <input type="text" name="input-nome" id="input-nome" />
+
+          <label for="input-email">Introduza o seu email</label>
+          <input type="email" name="input-email" id="input-email" />
+
+          <label for="area-msg">Introduza uma mensagem</label>
+          <textarea name="area-msg" id="area-msg"></textarea>
+
+          <button type="button" id="envio-btn">Simular envio</button>
+          <p id="aviso">Preencha os campos obrigatórios.</p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>TechBasto · Página base</p>
+    </footer>
+  </body>
+</html>
